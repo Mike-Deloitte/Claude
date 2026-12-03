@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "areas": [
+    { "id": "vocab", "label": "Vocabulary & phrases" },
+    { "id": "grammar", "label": "Grammar & sentences" },
+    { "id": "listening", "label": "Listening & pronunciation" },
+    { "id": "reading", "label": "Reading & writing" }
+  ],
+  "units": [
+    "content/units/unit-01.json",
+    "content/units/unit-02.json",
+    "content/units/unit-03.json",
+    "content/units/unit-04.json",
+    "content/units/unit-05.json"
+  ]
+}

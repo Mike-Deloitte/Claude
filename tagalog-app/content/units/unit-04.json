@@ -1,0 +1,127 @@
+{
+  "id": "unit-04",
+  "order": 4,
+  "title": "Everyday Phrases",
+  "titleTl": "Araw-araw na Pananalita",
+  "summary": "Handle common needs: food, directions, prices, and not understanding.",
+  "phrases": [
+    { "tl": "Gutom na ako.", "en": "I'm hungry.", "note": "Na adds 'now' or 'already'." },
+    { "tl": "Busog na ako.", "en": "I'm full.", "note": "Opposite of gutom." },
+    { "tl": "Uhaw ako.", "en": "I'm thirsty.", "note": "Ako can be dropped in casual talk." },
+    { "tl": "Nasaan ang banyo?", "en": "Where is the bathroom?", "note": "Nasaan = where is." },
+    { "tl": "Magkano ito?", "en": "How much is this?", "note": "Common when shopping." },
+    { "tl": "Ang mahal!", "en": "So expensive!", "note": "Taglish favorite. Ang sarap = so delicious." },
+    { "tl": "Naiintindihan ko.", "en": "I understand.", "note": "Hindi ko naiintindihan = I don't understand." },
+    { "tl": "Tara na!", "en": "Let's go!", "note": "Casual." },
+    { "tl": "Ayos lang.", "en": "It's okay.", "note": "Taglish: 'Okay lang.'" }
+  ],
+  "exercises": [
+    {
+      "id": "u04-v1",
+      "area": "vocab",
+      "type": "multiple_choice",
+      "prompt": "What does \"Gutom na ako\" mean?",
+      "options": ["I am hungry", "I am tired", "I am full"],
+      "answer": 0,
+      "explain": "Gutom means hungry. Busog means full."
+    },
+    {
+      "id": "u04-v2",
+      "area": "vocab",
+      "type": "matching",
+      "prompt": "Match each phrase to its meaning.",
+      "pairs": [["Magkano ito?", "How much is this?"], ["Nasaan ang banyo?", "Where is the bathroom?"], ["Naiintindihan ko.", "I understand."]],
+      "explain": "Nasaan asks where something is."
+    },
+    {
+      "id": "u04-v3",
+      "area": "vocab",
+      "type": "fill_blank",
+      "prompt": "Hindi ko ___. (I don't know.)",
+      "options": ["alam", "kain", "bahay"],
+      "answer": 0,
+      "explain": "Hindi ko alam means 'I don't know.'"
+    },
+    {
+      "id": "u04-g1",
+      "area": "grammar",
+      "type": "multiple_choice",
+      "prompt": "Which question means \"Where is the bathroom?\"",
+      "options": ["Nasaan ang banyo?", "Nasaan banyo?", "Ang banyo nasaan?"],
+      "answer": 0,
+      "explain": "Nasaan = where is. Ang marks the thing you're asking about."
+    },
+    {
+      "id": "u04-g2",
+      "area": "grammar",
+      "type": "sentence_build",
+      "prompt": "I don't understand.",
+      "tokens": ["naiintindihan", "Hindi", "ko"],
+      "answers": [["Hindi", "ko", "naiintindihan"]],
+      "explain": "Make it negative with Hindi in front: Hindi ko naiintindihan."
+    },
+    {
+      "id": "u04-l1",
+      "area": "listening",
+      "type": "listen_choice",
+      "prompt": "Listen, then choose the meaning.",
+      "say": "Uhaw ako.",
+      "options": ["I am thirsty", "I am hungry", "I am tired"],
+      "answer": 0,
+      "explain": "Uhaw means thirsty.",
+      "silent": {
+        "type": "multiple_choice",
+        "display": "tagalog",
+        "text": "Uhaw ako.",
+        "prompt": "Read the phrase. What does it mean?",
+        "options": ["I am thirsty", "I am hungry", "I am tired"],
+        "answer": 0,
+        "explain": "Uhaw means thirsty."
+      }
+    },
+    {
+      "id": "u04-l2",
+      "area": "listening",
+      "type": "speak",
+      "prompt": "Listen, repeat aloud, then rate how it sounded.",
+      "say": "Naiintindihan ko.",
+      "explain": "Break the long word into parts, say each one, then join them: nai-in-tin-di-han.",
+      "silent": {
+        "type": "multiple_choice",
+        "prompt": "How many syllables are in \"naiintindihan\"?",
+        "options": ["4", "5", "6"],
+        "answer": 1,
+        "explain": "Nai-in-tin-di-han has five syllables. Counting syllables helps with long words."
+      }
+    },
+    {
+      "id": "u04-r1",
+      "area": "reading",
+      "type": "multiple_choice",
+      "display": "tagalog",
+      "text": "Ang mahal!",
+      "prompt": "What is the speaker saying?",
+      "options": ["It's expensive!", "It's free!", "It's delicious!"],
+      "answer": 0,
+      "explain": "Mahal means expensive or dear. Masarap means delicious."
+    },
+    {
+      "id": "u04-r2",
+      "area": "reading",
+      "type": "translation",
+      "prompt": "Let's go!",
+      "accept": ["Tara na"],
+      "hint": "Tara means let's go.",
+      "explain": "Tara na is the casual, everyday form."
+    },
+    {
+      "id": "u04-r3",
+      "area": "reading",
+      "type": "multiple_choice",
+      "prompt": "Which spelling is correct for \"please say it again\"?",
+      "options": ["Pakiulit po", "Pakiulet po"],
+      "answer": 0,
+      "explain": "Pakiulit po means please say it again. Po keeps it polite."
+    }
+  ]
+}

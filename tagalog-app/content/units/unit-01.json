@@ -1,0 +1,126 @@
+{
+  "id": "unit-01",
+  "order": 1,
+  "title": "Greetings",
+  "titleTl": "Mga Pagbati",
+  "summary": "Say hello, thank someone, say goodbye, and reply politely.",
+  "phrases": [
+    { "tl": "Kumusta ka?", "en": "How are you?", "note": "Casual. Add po with elders or strangers." },
+    { "tl": "Mabuti naman, salamat.", "en": "I'm fine, thanks.", "note": "Naman softens the reply." },
+    { "tl": "Magandang umaga", "en": "Good morning", "note": "Used until about noon." },
+    { "tl": "Magandang hapon", "en": "Good afternoon", "note": "From around noon to late afternoon." },
+    { "tl": "Magandang gabi", "en": "Good evening", "note": "Used after dark. Also a goodnight greeting." },
+    { "tl": "Salamat po", "en": "Thank you (polite)", "note": "Po shows respect." },
+    { "tl": "Walang anuman", "en": "You're welcome", "note": "Literally 'nothing at all'." },
+    { "tl": "Paalam", "en": "Goodbye", "note": "Taglish: 'Bye, ingat!' (take care)." }
+  ],
+  "exercises": [
+    {
+      "id": "u01-v1",
+      "area": "vocab",
+      "type": "multiple_choice",
+      "prompt": "What does \"Magandang umaga\" mean?",
+      "options": ["Good morning", "Good evening", "Good night", "Goodbye"],
+      "answer": 0,
+      "explain": "Magandang umaga means good morning. Use it until about noon."
+    },
+    {
+      "id": "u01-v2",
+      "area": "vocab",
+      "type": "matching",
+      "prompt": "Match each word to its meaning.",
+      "pairs": [["Salamat", "Thank you"], ["Paalam", "Goodbye"], ["Oo", "Yes"], ["Hindi", "No"]],
+      "explain": "Opo is a polite 'yes' used with elders. Oo is the everyday form."
+    },
+    {
+      "id": "u01-v3",
+      "area": "vocab",
+      "type": "fill_blank",
+      "prompt": "Magandang ___ (good afternoon)",
+      "options": ["hapon", "gabi", "umaga"],
+      "answer": 0,
+      "explain": "Magandang hapon is used from around noon to late afternoon."
+    },
+    {
+      "id": "u01-g1",
+      "area": "grammar",
+      "type": "multiple_choice",
+      "prompt": "Which word makes this more polite? \"Salamat ___.\" (said to an elder)",
+      "options": ["po", "ng", "ay"],
+      "answer": 0,
+      "explain": "Po is a politeness particle. It follows the word it softens, as in Salamat po."
+    },
+    {
+      "id": "u01-g2",
+      "area": "grammar",
+      "type": "sentence_build",
+      "prompt": "Good morning! How are you?",
+      "tokens": ["Magandang", "umaga", "Kumusta", "ka"],
+      "answers": [["Magandang", "umaga", "Kumusta", "ka"]],
+      "explain": "Greet the time of day first, then ask Kumusta ka?"
+    },
+    {
+      "id": "u01-l1",
+      "area": "listening",
+      "type": "listen_choice",
+      "prompt": "Listen, then choose the meaning.",
+      "say": "Magandang hapon po.",
+      "options": ["Good afternoon", "Good evening", "Good morning"],
+      "answer": 0,
+      "explain": "Po adds respect when speaking to elders or strangers.",
+      "silent": {
+        "type": "multiple_choice",
+        "display": "tagalog",
+        "text": "Magandang hapon po.",
+        "prompt": "Read the phrase. What does it mean?",
+        "options": ["Good afternoon", "Good evening", "Good morning"],
+        "answer": 0,
+        "explain": "Po adds respect when speaking to elders or strangers."
+      }
+    },
+    {
+      "id": "u01-l2",
+      "area": "listening",
+      "type": "speak",
+      "prompt": "Listen, repeat aloud, then rate how it sounded.",
+      "say": "Pasensya na.",
+      "explain": "Pasensya na means sorry or excuse me. Repeat it slowly, one part at a time.",
+      "silent": {
+        "type": "multiple_choice",
+        "prompt": "Which syllable is stressed in \"pasensya\"?",
+        "options": ["PA-sen-sya", "pa-SEN-sya", "pa-sen-SYA"],
+        "answer": 1,
+        "explain": "In this word the stress falls on 'sen'. Tagalog stress is not shown in everyday spelling, so these guides are a learning aid."
+      }
+    },
+    {
+      "id": "u01-r1",
+      "area": "reading",
+      "type": "multiple_choice",
+      "display": "tagalog",
+      "text": "Salamat!",
+      "prompt": "Someone says this to you. How do you reply?",
+      "options": ["Walang anuman.", "Magandang gabi.", "Hindi ko alam."],
+      "answer": 0,
+      "explain": "Walang anuman means you're welcome."
+    },
+    {
+      "id": "u01-r2",
+      "area": "reading",
+      "type": "translation",
+      "prompt": "Good evening.",
+      "accept": ["Magandang gabi", "Magandang gabi po"],
+      "hint": "Gabi means evening or night.",
+      "explain": "Magandang gabi is the everyday greeting after dark."
+    },
+    {
+      "id": "u01-r3",
+      "area": "reading",
+      "type": "multiple_choice",
+      "prompt": "Which spelling is correct for \"I'm sorry\" (pasensya na)?",
+      "options": ["Pasinsiya na", "Pasensya na"],
+      "answer": 1,
+      "explain": "Pasensya na is the standard spelling."
+    }
+  ]
+}
