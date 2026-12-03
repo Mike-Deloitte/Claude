@@ -1,0 +1,14 @@
+{
+  "name": "Tagalog Practice",
+  "short_name": "Tagalog",
+  "description": "Learn everyday Tagalog with audio or silent reading-and-writing sessions. Data stays on your device.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f6f4ee",
+  "theme_color": "#1f6f5c",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "id": "unit-05",
+  "order": 5,
+  "title": "Simple Sentences",
+  "titleTl": "Mga Simpleng Pangungusap",
+  "summary": "Describe things, say what you want, and say where you are.",
+  "phrases": [
+    { "tl": "Mabait siya.", "en": "He/She is kind.", "note": "Siya works for he or she." },
+    { "tl": "Malaki ang bahay.", "en": "The house is big.", "note": "Pattern: adjective + ang + noun." },
+    { "tl": "Gusto ko ng kape.", "en": "I want coffee.", "note": "Ng marks the thing you want." },
+    { "tl": "Hindi ako kumakain ng karne.", "en": "I don't eat meat.", "note": "Hindi + ako + verb + ng + object." },
+    { "tl": "Nasa bahay ako.", "en": "I'm at home.", "note": "Nasa = is at / located at." },
+    { "tl": "Kumain ka na ba?", "en": "Have you eaten?", "note": "A common Filipino greeting." },
+    { "tl": "Nasaan ka?", "en": "Where are you?", "note": "Nasaan = where is." },
+    { "tl": "Gusto ko ng kanin.", "en": "I want rice.", "note": "Kanin = cooked rice." }
+  ],
+  "exercises": [
+    {
+      "id": "u05-v1",
+      "area": "vocab",
+      "type": "multiple_choice",
+      "prompt": "What does \"mabait\" mean?",
+      "options": ["Kind", "Tall", "Tired"],
+      "answer": 0,
+      "explain": "Mabait means kind."
+    },
+    {
+      "id": "u05-v2",
+      "area": "vocab",
+      "type": "matching",
+      "prompt": "Match each describing word to its meaning.",
+      "pairs": [["Malaki", "Big"], ["Maliit", "Small"], ["Masarap", "Delicious"]],
+      "explain": "Many describing words start with ma-."
+    },
+    {
+      "id": "u05-v3",
+      "area": "vocab",
+      "type": "fill_blank",
+      "prompt": "Ang bahay ay ___. (big)",
+      "options": ["malaki", "kumakain", "kaibigan"],
+      "answer": 0,
+      "explain": "Malaki means big. Ang bahay ay malaki is a full sentence."
+    },
+    {
+      "id": "u05-g1",
+      "area": "grammar",
+      "type": "multiple_choice",
+      "prompt": "Which sentence means \"I don't eat meat\"?",
+      "options": ["Hindi ako kumakain ng karne.", "Ako kumakain hindi karne.", "Hindi kumain ako karne."],
+      "answer": 0,
+      "explain": "Pattern: Hindi + ako + verb + ng + object."
+    },
+    {
+      "id": "u05-g2",
+      "area": "grammar",
+      "type": "sentence_build",
+      "prompt": "I want coffee.",
+      "tokens": ["kape", "Gusto", "ng", "ko"],
+      "answers": [["Gusto", "ko", "ng", "kape"]],
+      "explain": "Gusto ko ng kape. Ng marks the thing you want."
+    },
+    {
+      "id": "u05-l1",
+      "area": "listening",
+      "type": "listen_choice",
+      "prompt": "Listen, then choose the meaning.",
+      "say": "Nasa bahay ako.",
+      "options": ["I am at home", "I am at school", "I am at work"],
+      "answer": 0,
+      "explain": "Nasa means located at. Bahay means house or home.",
+      "silent": {
+        "type": "multiple_choice",
+        "display": "tagalog",
+        "text": "Nasa bahay ako.",
+        "prompt": "Read the phrase. What does it mean?",
+        "options": ["I am at home", "I am at school", "I am at work"],
+        "answer": 0,
+        "explain": "Nasa means located at. Bahay means house or home."
+      }
+    },
+    {
+      "id": "u05-l2",
+      "area": "listening",
+      "type": "speak",
+      "prompt": "Listen, repeat aloud, then rate how it sounded.",
+      "say": "Kumain ka na ba?",
+      "explain": "A friendly way to ask whether someone has eaten. It is often used as a greeting.",
+      "silent": {
+        "type": "multiple_choice",
+        "prompt": "How many syllables are in \"kumain\" (ate / to eat)?",
+        "options": ["2", "3", "4"],
+        "answer": 1,
+        "explain": "Ku-ma-in has three syllables."
+      }
+    },
+    {
+      "id": "u05-r1",
+      "area": "reading",
+      "type": "multiple_choice",
+      "display": "tagalog",
+      "text": "Nasaan ka?",
+      "prompt": "What is being asked?",
+      "options": ["Where are you?", "Who are you?", "What do you want?"],
+      "answer": 0,
+      "explain": "Nasaan = where is. Ka = you."
+    },
+    {
+      "id": "u05-r2",
+      "area": "reading",
+      "type": "translation",
+      "prompt": "I want rice.",
+      "accept": ["Gusto ko ng kanin"],
+      "hint": "Kanin means cooked rice.",
+      "explain": "Ng marks the thing you want."
+    },
+    {
+      "id": "u05-r3",
+      "area": "reading",
+      "type": "multiple_choice",
+      "prompt": "Which spelling is correct for \"kind\"?",
+      "options": ["mabait", "mabayt"],
+      "answer": 0,
+      "explain": "Mabait means kind."
+    }
+  ]
+}

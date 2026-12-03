@@ -1,0 +1,126 @@
+{
+  "id": "unit-02",
+  "order": 2,
+  "title": "Introductions",
+  "titleTl": "Pagpapakilala",
+  "summary": "Introduce yourself, ask someone's name, and say where you're from.",
+  "phrases": [
+    { "tl": "Ako si Maria.", "en": "I am Maria.", "note": "Si comes before a personal name." },
+    { "tl": "Ano ang pangalan mo?", "en": "What is your name?", "note": "Formal: Ano po ang pangalan ninyo?" },
+    { "tl": "Ang pangalan ko ay Mike.", "en": "My name is Mike.", "note": "Ang + noun + ko = my ___." },
+    { "tl": "Ikinagagalak kitang makilala.", "en": "Nice to meet you.", "note": "Formal. Taglish speakers often just say 'Nice to meet you!'" },
+    { "tl": "Taga-saan ka?", "en": "Where are you from?", "note": "Taga- + a place means 'from ___'." },
+    { "tl": "Taga-Cebu ako.", "en": "I'm from Cebu.", "note": "Same pattern for any place." },
+    { "tl": "Pilipino ako.", "en": "I'm Filipino.", "note": "Pilipino is used for people." },
+    { "tl": "Ito ang kaibigan ko.", "en": "This is my friend.", "note": "Ito = this. Kaibigan = friend." }
+  ],
+  "exercises": [
+    {
+      "id": "u02-v1",
+      "area": "vocab",
+      "type": "multiple_choice",
+      "prompt": "What does \"Ikinagagalak kitang makilala\" mean?",
+      "options": ["Nice to meet you", "Where are you from?", "I am sorry"],
+      "answer": 0,
+      "explain": "A polite way to say nice to meet you. It is often shortened in everyday speech."
+    },
+    {
+      "id": "u02-v2",
+      "area": "vocab",
+      "type": "matching",
+      "prompt": "Match each phrase to its meaning.",
+      "pairs": [["Ako si Maria.", "I am Maria."], ["Pilipino ako.", "I am Filipino."], ["Taga-Cebu ako.", "I am from Cebu."]],
+      "explain": "Taga- plus a place means 'from ___'. Pilipino is used for people; Pilipinas is the country."
+    },
+    {
+      "id": "u02-v3",
+      "area": "vocab",
+      "type": "fill_blank",
+      "prompt": "Ako ___ Maria.",
+      "options": ["si", "ng", "sa"],
+      "answer": 0,
+      "explain": "Si comes before a personal name after ako."
+    },
+    {
+      "id": "u02-g1",
+      "area": "grammar",
+      "type": "multiple_choice",
+      "prompt": "Which question means \"What is your name?\"",
+      "options": ["Ano ang pangalan mo?", "Ano pangalan ang mo?", "Mo ang pangalan ano?"],
+      "answer": 0,
+      "explain": "Ano ang pangalan mo? Mo is the informal 'your'. With elders, use Ano po ang pangalan ninyo?"
+    },
+    {
+      "id": "u02-g2",
+      "area": "grammar",
+      "type": "sentence_build",
+      "prompt": "My name is Mike.",
+      "tokens": ["Ang", "pangalan", "ko", "ay", "Mike"],
+      "answers": [["Ang", "pangalan", "ko", "ay", "Mike"]],
+      "explain": "Ang pangalan ko ay Mike is the standard form. Taglish speakers also say 'Mike ang pangalan ko' in casual talk."
+    },
+    {
+      "id": "u02-l1",
+      "area": "listening",
+      "type": "listen_choice",
+      "prompt": "Listen, then choose the meaning.",
+      "say": "Taga-saan ka?",
+      "options": ["Where are you from?", "What is your name?", "Where do you live?"],
+      "answer": 0,
+      "explain": "Taga-saan asks where someone is from. Saan ka nakatira? asks where someone lives.",
+      "silent": {
+        "type": "multiple_choice",
+        "display": "tagalog",
+        "text": "Taga-saan ka?",
+        "prompt": "Read the phrase. What does it mean?",
+        "options": ["Where are you from?", "What is your name?", "Where do you live?"],
+        "answer": 0,
+        "explain": "Taga-saan asks where someone is from. Saan ka nakatira? asks where someone lives."
+      }
+    },
+    {
+      "id": "u02-l2",
+      "area": "listening",
+      "type": "speak",
+      "prompt": "Listen, repeat aloud, then rate how it sounded.",
+      "say": "Ikinagagalak kitang makilala.",
+      "explain": "Say it slowly and repeat the key word, makilala (to get to know).",
+      "silent": {
+        "type": "multiple_choice",
+        "prompt": "Which syllable is stressed in \"makilala\" (to get to know)?",
+        "options": ["MA-ki-la-la", "ma-ki-LA-la", "ma-ki-la-LA"],
+        "answer": 1,
+        "explain": "In this word the stress falls on the third syllable: ma-ki-LA-la."
+      }
+    },
+    {
+      "id": "u02-r1",
+      "area": "reading",
+      "type": "multiple_choice",
+      "display": "tagalog",
+      "text": "Ito si Ana, ang kaibigan ko.",
+      "prompt": "Who is Ana to the speaker?",
+      "options": ["A friend", "A teacher", "A parent"],
+      "answer": 0,
+      "explain": "Ang kaibigan ko means 'my friend'."
+    },
+    {
+      "id": "u02-r2",
+      "area": "reading",
+      "type": "translation",
+      "prompt": "This is my friend.",
+      "accept": ["Ito ang kaibigan ko"],
+      "hint": "Ito = this. Kaibigan = friend.",
+      "explain": "Ang + noun + ko shows 'my ___'."
+    },
+    {
+      "id": "u02-r3",
+      "area": "reading",
+      "type": "multiple_choice",
+      "prompt": "Which spelling is correct for \"friend\"?",
+      "options": ["kaibigan", "kaibgan"],
+      "answer": 0,
+      "explain": "Kaibigan means friend. Watch the 'ig' in the middle."
+    }
+  ]
+}

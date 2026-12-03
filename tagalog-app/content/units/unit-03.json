@@ -1,0 +1,126 @@
+{
+  "id": "unit-03",
+  "order": 3,
+  "title": "Numbers",
+  "titleTl": "Mga Numero",
+  "summary": "Count from one to twenty, and use numbers with things, prices, and ages.",
+  "phrases": [
+    { "tl": "isa", "en": "one", "note": "Before a noun: isang libro (one book)." },
+    { "tl": "dalawa", "en": "two", "note": "Before a noun: dalawang libro." },
+    { "tl": "tatlo", "en": "three", "note": "Before a noun: tatlong libro." },
+    { "tl": "lima", "en": "five", "note": "Before a noun: limang piso (five pesos)." },
+    { "tl": "sampu", "en": "ten", "note": "Before a noun: sampung piso." },
+    { "tl": "dalawampu", "en": "twenty", "note": "Dalawampu't lima = 25." },
+    { "tl": "Isang daan", "en": "one hundred", "note": "Daan = hundred." },
+    { "tl": "Magkano?", "en": "How much?", "note": "Ask prices with 'Magkano ito?'" }
+  ],
+  "exercises": [
+    {
+      "id": "u03-v1",
+      "area": "vocab",
+      "type": "multiple_choice",
+      "prompt": "What number is \"pito\"?",
+      "options": ["Seven", "Eight", "Nine"],
+      "answer": 0,
+      "explain": "Pito is seven. Walo is eight and siyam is nine."
+    },
+    {
+      "id": "u03-v2",
+      "area": "vocab",
+      "type": "matching",
+      "prompt": "Match each Tagalog number to its digit.",
+      "pairs": [["isa", "1"], ["lima", "5"], ["sampu", "10"]],
+      "explain": "These are the base forms, used when counting on their own."
+    },
+    {
+      "id": "u03-v3",
+      "area": "vocab",
+      "type": "fill_blank",
+      "prompt": "Ang edad ko ay ___ (25).",
+      "options": ["dalawampu't lima", "lima", "dalawa"],
+      "answer": 0,
+      "explain": "Dalawampu't lima is 25. Ang edad ko ay means 'my age is'."
+    },
+    {
+      "id": "u03-g1",
+      "area": "grammar",
+      "type": "multiple_choice",
+      "prompt": "Which is correct for \"three books\"?",
+      "options": ["tatlong libro", "tatlo libro", "tatlo na libro"],
+      "answer": 0,
+      "explain": "Before a noun, numbers take -ng: tatlong libro. Tatlo stands alone, as in 'Ilan? Tatlo.' (How many? Three.)"
+    },
+    {
+      "id": "u03-g2",
+      "area": "grammar",
+      "type": "sentence_build",
+      "prompt": "I have two cats.",
+      "tokens": ["May", "dalawang", "pusa", "ako"],
+      "answers": [["May", "dalawang", "pusa", "ako"]],
+      "explain": "May means 'there is' or 'I have'. The number takes -ng before the noun: dalawang pusa."
+    },
+    {
+      "id": "u03-l1",
+      "area": "listening",
+      "type": "listen_choice",
+      "prompt": "Listen, then choose the meaning.",
+      "say": "Sampung piso.",
+      "options": ["Ten pesos", "Twenty pesos", "Ten dollars"],
+      "answer": 0,
+      "explain": "Sampu becomes sampung before a noun: sampung piso.",
+      "silent": {
+        "type": "multiple_choice",
+        "display": "tagalog",
+        "text": "Sampung piso.",
+        "prompt": "Read the phrase. What does it mean?",
+        "options": ["Ten pesos", "Twenty pesos", "Ten dollars"],
+        "answer": 0,
+        "explain": "Sampu becomes sampung before a noun: sampung piso."
+      }
+    },
+    {
+      "id": "u03-l2",
+      "area": "listening",
+      "type": "speak",
+      "prompt": "Listen, repeat aloud, then rate how it sounded.",
+      "say": "Dalawampu.",
+      "explain": "Dalawampu means twenty. Say it slowly and listen for where the stress falls.",
+      "silent": {
+        "type": "multiple_choice",
+        "prompt": "Which syllable is stressed in \"dalawampu\" (twenty)?",
+        "options": ["da-LA-wam-pu", "da-la-WAM-pu", "da-la-wam-PU"],
+        "answer": 1,
+        "explain": "In this word the stress falls on 'wam': da-la-WAM-pu."
+      }
+    },
+    {
+      "id": "u03-r1",
+      "area": "reading",
+      "type": "multiple_choice",
+      "display": "tagalog",
+      "text": "Isang daan.",
+      "prompt": "What number is this?",
+      "options": ["100", "10", "1,000"],
+      "answer": 0,
+      "explain": "Isang daan is one hundred."
+    },
+    {
+      "id": "u03-r2",
+      "area": "reading",
+      "type": "translation",
+      "prompt": "Five pesos.",
+      "accept": ["Limang piso"],
+      "hint": "Lima becomes limang before a noun.",
+      "explain": "Limang piso means five pesos."
+    },
+    {
+      "id": "u03-r3",
+      "area": "reading",
+      "type": "multiple_choice",
+      "prompt": "Which spelling is correct for \"nine\"?",
+      "options": ["siyam", "syam"],
+      "answer": 0,
+      "explain": "Siyam means nine."
+    }
+  ]
+}
